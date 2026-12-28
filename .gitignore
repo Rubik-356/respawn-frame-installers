@@ -1,0 +1,4 @@
+# only installers go into this repository
+*
+!.gitignore
+!RespawnFrame-Setup-*.exe
